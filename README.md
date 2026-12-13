@@ -27,7 +27,7 @@
 ```js
 const edrian = {
   role:      "Full-Stack Developer (Laravel + React)",
-  location:  "San Miguel, Bulacan 🇵🇭",
+  location:  "San Miguel, Bulacan, Philippines",
   education: "BS Information Technology, BASC ('25)",
   laravel:   "Since 2024, for clients and in production",
   focus:     ["Backend & APIs", "Auth & Security", "Testing", "Deploys"],
